@@ -5,5 +5,5 @@ This Common Service Pattern library has been created to support more consistent,
 
 This library is at an early stage of development with the first draft version of the Check something pattern.
 
-To navigate this library use the sidebar navigation links.
-[[images/inperson.png]]
+To navigate this library use the sidebar navigation links.<br><br>
+![inperson](https://user-images.githubusercontent.com/53617887/73273622-3a015d80-41dc-11ea-9796-f4d1cfc63e41.png)
