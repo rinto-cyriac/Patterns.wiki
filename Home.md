@@ -6,3 +6,4 @@ This Common Service Pattern library has been created to support more consistent,
 This library is at an early stage of development with the first draft version of the Check something pattern.
 
 To navigate this library use the sidebar navigation links.
+[[images/inperson.png]]
